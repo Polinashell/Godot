@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://biwyis356rtw0"
+path="res://.godot/imported/Ahmed Abdalla - Sok Il Halawa Gabar_(x-Minusovka.ru).mp3-4ebdc9ebbad91f28fe0f860541234816.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/Ahmed Abdalla - Sok Il Halawa Gabar_(x-Minusovka.ru).mp3"
+dest_files=["res://.godot/imported/Ahmed Abdalla - Sok Il Halawa Gabar_(x-Minusovka.ru).mp3-4ebdc9ebbad91f28fe0f860541234816.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
